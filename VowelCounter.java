@@ -15,6 +15,12 @@ public class VowelCounter {
         return count;
     }
 
+    public static void printStringInfo(String input) {
+        System.out.println("Original string: " + input);
+        System.out.println("Length: " + input.length());
+        System.out.println("Vowel count: " + countVowels(input));
+    }
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
