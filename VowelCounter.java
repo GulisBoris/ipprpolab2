@@ -4,10 +4,11 @@ public class VowelCounter {
 
     public static int countVowels(String input) {
         int count = 0;
-        String vowels = "aeiouAEIOU";
-        //test
-        for (int i = 0; i < input.length(); i++) {
-            if (vowels.indexOf(input.charAt(i)) != -1) {
+        String vowels = "aeiou";
+        String lowerInput = input.toLowerCase();
+
+        for (int i = 0; i < lowerInput.length(); i++) {
+            if (vowels.indexOf(lowerInput.charAt(i)) != -1) {
                 count++;
             }
         }
