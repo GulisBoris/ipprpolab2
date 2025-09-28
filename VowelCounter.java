@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class VowelCounter {
 
     public static int countVowels(String input) {
@@ -13,9 +15,15 @@ public class VowelCounter {
     }
 
     public static void main(String[] args) {
-        String testString = "Hello World";
-        int vowelCount = countVowels(testString);
-        System.out.println("String: " + testString);
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter a string: ");
+        String input = scanner.nextLine();
+
+        int vowelCount = countVowels(input);
+        System.out.println("String: " + input);
         System.out.println("Vowel count: " + vowelCount);
+
+        scanner.close();
     }
 }
